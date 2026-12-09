@@ -7,7 +7,7 @@ awscli==1.46.3
 botocore==1.44.19
 boto3==1.44.19
 certifi==2026.11.20
-cryptography>=51.0.1  # https://nvd.nist.gov/vuln/detail/CVE-2026-39892
+cryptography>=51.0.1
 dask==2024.8.0
 h5py==3.16.0
 ipykernel==7.4.0
