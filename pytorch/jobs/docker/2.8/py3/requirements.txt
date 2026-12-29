@@ -1,10 +1,10 @@
-amazon-braket-default-simulator==1.43.2
+amazon-braket-default-simulator==1.43.4
 amazon-braket-pennylane-plugin==1.36.1.post0
-amazon-braket-schemas==1.33.2
-amazon-braket-sdk==1.128.2
+amazon-braket-schemas==1.33.4
+amazon-braket-sdk==1.129.0
 awscli==1.46.3
-botocore==1.45.5
-boto3==1.45.5
+botocore==1.45.8
+boto3==1.45.8
 certifi>=2026.11.20
 cuda-quantum-cu12==0.16.0
 cudaq-qec-cu12==0.8.0
